@@ -1,12 +1,63 @@
-# 💫 About Me:
-MERLIN PRATHEESH R<br>Frontend Developer<br>CONTACT<br>Nagercoil, Tamil Nadu<br>629001, India<br>+91 97501 18258<br>merlinpratheesh@gmail.com<br>github.com/merlinpratheesh<br>TECHNICAL SKILLS<br>Frameworks<br>Angular (2+ to Angular 20)<br>AngularJS<br>NgRx<br>RxJS<br>Nx Workspace<br>Languages<br>TypeScript<br>JavaScript<br>HTML5 · CSS3<br>Backend<br>Node.js<br>MongoDB<br>Firebase<br>REST APIs<br>Tools<br>Git · GitHub<br>Bootstrap<br>Angular Material<br>Postman · VS Code	PROFESSIONAL SUMMARY<br>Frontend Developer with 5+ years of experience developing enterprise web applications and Single Page Applications using Angular, TypeScript, Nx Workspace, RxJS, NgRx, Firebase, and REST APIs. Experienced in building HRMS, ESS, and Assessment Management systems with reusable components, role-based authentication, responsive UI, and performance optimization.<br>PROFESSIONAL EXPERIENCE<br>Aug 2023 – Present<br>Senior Software Developer<br>Freelancer<br>•  Developed enterprise web applications using Angular within an Nx Monorepo Workspace.<br>•  Designed Assessment Management modules including scheduling, assessment player, result pages, and REST API integration.<br>•  Implemented role-based authentication, authorization, session management, lock screen functionality, and dynamic menu rendering.<br>•  Developed reusable UI components and optimized application performance.<br>•  Collaborated with cross-functional teams to deliver scalable enterprise solutions.<br>Mar 2022 – Aug 2023<br>Frontend Developer<br>Vin Bytes Technologies Pvt Ltd<br>•  Developed responsive Angular applications using reusable components.<br>•  Integrated REST APIs and implemented new application features.<br>•  Led a small Angular development team and supported junior developers.<br>•  Participated in testing, code reviews, and production deployments.<br> <br>MERLIN PRATHEESH R<br>Frontend Developer<br>EDUCATION<br>2012<br>Bachelor of Engineering<br>Electronics and Communication<br>Anna University, Chennai<br>CGPA: 70.6%<br>2008<br>Higher Secondary (HSC)<br>St. Antony’s Higher Secondary School, Nagercoil<br>80%<br>2006<br>SSLC<br>St. Antony’s Higher Secondary School, Nagercoil<br>81.6%<br>EXTRA ACTIVITIES<br>Institution of Engineering and Technology (IET)<br>National Service Scheme (NSS)<br>Youth Club<br>LANGUAGES<br>Tamil • English	PROFESSIONAL EXPERIENCE (CONT.)<br>Jun 2020 – Feb 2022<br>Frontend Software Developer<br>Candiser Software Pvt Ltd<br>•  Developed Single Page Applications using Angular, AngularJS, TypeScript, HTML, CSS, Bootstrap, and JavaScript.<br>•  Managed application state using NgRx.<br>•  Integrated Firebase and REST APIs.<br>•  Built reusable and responsive UI components.<br>Sep 2014 – May 2020<br>Business Development Executive<br>Tech Power Solutions<br>•  Developed business opportunities with engineering colleges and educational institutions.<br>•  Promoted and coordinated engineering final-year academic projects.<br>•  Conducted seminars and presentations for students.<br>•  Prepared quotations, proposals, and coordinated project delivery.<br>•  Managed client relationships from lead generation to post-delivery support.<br>Feb 2013 – Aug 2014<br>Technical Processor<br>Prodapt<br>•  Handled telecom backend processes and provided technical support to clients.<br>DECLARATION<br>I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief.<br>Merlin Pratheesh R<br><br>
+# Hi, I'm Merlin Pratheesh R 👋
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=merlinpratheesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=merlinpratheesh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=merlinpratheesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Senior Frontend Developer · Angular Specialist · Enterprise Web Applications**
+
+I'm a frontend developer based in Nagercoil, Tamil Nadu, India, with **6+ years of frontend development experience**. I build scalable, responsive web applications with Angular, TypeScript, RxJS, NgRx and Nx.
+
+I enjoy turning complex business requirements into intuitive interfaces, reusable components and maintainable frontend applications.
+
+## 🛠️ Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | Angular (v2–20), AngularJS, TypeScript, JavaScript, HTML5, CSS3 |
+| Architecture & State | Nx Monorepo, RxJS, NgRx, SPA architecture |
+| UI & Styling | Angular Material, Bootstrap, Responsive Web Design |
+| Backend & Integration | Node.js, MongoDB, Firebase, REST APIs |
+| Developer Tools | Git, GitHub, Postman, VS Code |
+
+<p>
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="RxJS" src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
+  <img alt="NgRx" src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white" />
+  <img alt="Nx" src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+## 💻 What I Build
+
+- **Enterprise Angular applications** — maintainable single-page applications and reusable UI components.
+- **Assessment management systems** — scheduling, assessment player workflows, result pages and REST API integration.
+- **HRMS & Employee Self-Service** — business applications for HR and employee workflows.
+- **Authentication & authorization** — role-based access, session management and dynamic navigation.
+- **State management** — reactive application flows with NgRx and RxJS.
+
+## 👨‍💻 Professional Experience
+
+| Role | Organization | Period |
+| --- | --- | --- |
+| Senior Software Developer | Freelance | Aug 2023 – Present |
+| Frontend Developer | Vin Bytes Technologies | Mar 2022 – Aug 2023 |
+| Frontend Software Developer | Candiser Software | Jun 2020 – Feb 2022 |
+
+Alongside development, I've led a small Angular team, supported junior developers and contributed to code reviews, testing and production releases.
+
+## 🔍 Areas of Interest
+
+- Modern Angular development and frontend architecture
+- Scalable Nx monorepos and reusable component design
+- Application performance and responsive user experiences
+- AI-assisted software development and emerging technologies
+
+## 🌐 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-merlinpratheesh-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/merlinpratheesh)
+
+📍 Nagercoil, Tamil Nadu, India
 
 ---
-[![](https://komarev.com/ghpvc/?username=merlinpratheesh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Build with clarity. Keep learning. Create technology that makes a difference.**
